@@ -10,18 +10,22 @@
         <form id="form">
             <h2>Send me a message!</h2>
             
-            <p>Pick a gift: </p>
+            <p>Pick a gift: (this will be shown on the tree)</p>
             <div id="picker">
                 <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png" alt="star"></label>
                 <label><input type="radio" name="gift" value="gift2.png"><img src="gift2.png" alt="bauble"></label>
                 <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png" alt="bulb"></label>
             </div>
 
-            <label for="nameInput">Name</label>
-            <input id="nameInput" type="text" maxlength="30" required>
+            <div id="formInfo">
+                <label for="nameInput">Name: </label>
+                <input id="nameInput" type="text" maxlength="30" required>
+                
+                <div></div>
 
-            <label for="messageInput">Message</label>
-            <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+                <label for="messageInput">Message: </label>
+                <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+            </div>
 
             <p>Your message will be visible to everyone who visits this page.</p>
 
@@ -38,8 +42,8 @@
     </dialog>
     <body>
         <h1>Send me messages!</h1>
-        <p id="count">0 messages!</p>
-        <p id="hint">Tap the tree where you want your gift!</p>
+        <p id="count">Gifts: 0</p>
+        <p id="hint" hidden>Tap the tree where you want your gift!</p>
         <div id="tree">
             <img id="treeImg" src="tree.png" alt="Christmas Tree">
         </div>
