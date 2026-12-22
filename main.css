@@ -68,3 +68,8 @@ button:active{
 #tree.placing .gift{
     pointer-events: none;
 }
+
+#writeBox{
+    background-color: lightgoldenrodyellow;
+    border: 3px solid gold;
+}
